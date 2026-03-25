@@ -1,0 +1,5 @@
+flatbuffers
+numpy
+mcap
+foxglove-schemas-flatbuffer
+mcap-data-loader

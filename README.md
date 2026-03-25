@@ -46,9 +46,14 @@ Each approach is tested for:
 
 ### Prerequisites
 
+Make sure these ROS 2 Python packages are already installed in your ROS 2 environment:
+
+- `rclpy`
+- `geometry_msgs`
+- `std_msgs`
+
 ```bash
-pip install flatbuffers numpy mcap rclpy geometry-msgs std-msgs \
-            foxglove-schemas-flatbuffer mcap-data-loader
+pip install -r requirements.txt
 ```
 
 ### Running Benchmarks
